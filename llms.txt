@@ -1,0 +1,16 @@
+# seri.dev
+
+> Lorem ipsum dolor sit amet.
+
+## Posts
+
+- [Lorem Ipsum Dolor](https://seri.dev/posts/2026/02/lorem-ipsum.md): Consectetur adipiscing elit.
+- [Sit Amet Consectetur](https://seri.dev/posts/2026/01/sit-amet-consectetur.md): Sed do eiusmod tempor.
+- [Ut Labore et Dolore Magna](https://seri.dev/posts/2025/12/ut-labore-et-dolore.md): Quis nostrud exercitation.
+- [Duis Aute Irure](https://seri.dev/posts/2025/11/duis-aute-irure.md): Velit esse cillum dolore eu fugiat.
+
+## Pages
+
+- [Contact](https://seri.dev/contact/): Ut enim ad minim veniam.
+- [Experience](https://seri.dev/experience/): Quis nostrud exercitation ullamco.
+- [Projects](https://seri.dev/projects/): Duis aute irure dolor in reprehenderit.
